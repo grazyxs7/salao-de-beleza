@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bella Beauty | Salão de Beleza</title>
+
+<style>
+
+html{ scroll-behavior:smooth; }
+
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:#ffc9ef;
+  color:#333;
+  padding-top:80px;
+}
+
+/* HEADER */
+.header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#ffbefc;
+  box-shadow:0 3px 15px rgba(0,0,0,0.08);
+  z-index:1000;
+}
+
+.header-container{
+  max-width:1200px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:#000000;
+  font-size:28px;
+  font-weight:bold;
+}
+
+.header nav{
+  display:flex;
+  gap:20px;
+}
+
+.header nav a{
+  color:#000000;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.header nav a:hover{
+  color:#ff4fa3;
+}
+
+/* BANNER */
+.banner{
+  position:relative;
+}
+
+.banner img{
+  width:100%;
+  height:650px;
+  object-fit:cover;
+  filter:brightness(0.85);
+}
+
+.banner-texto{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%);
+  text-align:center;
+}
+
+.banner-texto h1{
+  font-size:60px;
+  color:#fff;
+}
+
+.banner-texto p{
+  font-size:22px;
+  color:#fff;
+}
+
+.banner-texto a{
+  background:#ff4fa3;
+  color:#fff;
+  padding:15px 35px;
+  border-radius:40px;
+  text-decoration:none;
+}
+
+/* TITULO */
+.titulo{
+  text-align:center;
+  color:#ff4fa3;
+  font-size:40px;
+  margin:40px 0;
+}
+
+/* SERVIÇOS */
+.servicos{
+  padding:80px 20px;
+  background:#fff;
+  text-align:center;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.card{
+  background:#fff;
+  padding:20px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.card img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  border-radius:15px;
+}
+
+.card h3{
+  color:#ff4fa3;
+}
+
+.card button{
+  background:#ff4fa3;
+  border:none;
+  padding:12px 25px;
+  border-radius:30px;
+  color:#fff;
+  cursor:pointer;
+}
+
+/* AGENDAMENTOS */
+.agendamento{
+  background:#ffe6f2;
+  padding:80px 20px;
+  text-align:center;
+}
+
+.agendamento ul{
+  list-style:none;
+  padding:0;
+  max-width:600px;
+  margin:auto;
+}
+
+.agendamento li{
+  background:#fff;
+  margin:10px 0;
+  padding:15px;
+  border-radius:12px;
+  display:flex;
+  justify-content:space-between;
+}
+
+/* AVALIAÇÕES */
+.avaliacoes{
+  background:#fff;
+  padding:80px 20px;
+  text-align:center;
+}
+
+.avaliacoes input,
+.avaliacoes select,
+.avaliacoes textarea{
+  width:300px;
+  max-width:90%;
+  padding:10px;
+  margin:8px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+.avaliacoes textarea{
+  height:80px;
+}
+
+.avaliacoes button{
+  background:#ff4fa3;
+  color:#fff;
+  border:none;
+  padding:12px 25px;
+  border-radius:30px;
+  cursor:pointer;
+}
+
+.avaliacoes ul{
+  list-style:none;
+  padding:0;
+  max-width:600px;
+  margin:auto;
+}
+
+.avaliacoes li{
+  background:#f7f7fb;
+  margin:10px 0;
+  padding:12px;
+  border-radius:10px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.08);
+  text-align:left;
+}
+
+/* CONTATO */
+.contato{
+  text-align:center;
+  padding:80px 20px;
+}
+
+.btn{
+  background:#25D366;
+  padding:18px 40px;
+  border-radius:50px;
+  color:#fff;
+  text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+  background:#f1f1f1;
+  text-align:center;
+  padding:25px;
+  color:#777;
+}
+
+/* RESPONSIVO */
+@media(max-width:900px){
+  .cards{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-container">
+    <div class="logo">✨ Bella Beauty</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#agendamento">Agendamentos</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<!-- BANNER -->
+<section class="banner" id="inicio">
+  <img src="img/salao-de-beleza-moderno.webp">
+  <div class="banner-texto">
+    <h1>Realce Sua Beleza</h1>
+    <p>Beleza e cuidado em um só lugar</p>
+    <a href="#servicos">Agendar Agora</a>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos" class="servicos">
+
+<h2 class="titulo">✨ Nossos Serviços</h2>
+
+<div class="cards">
+
+  <div class="card">
+    <img src="img/cabelo.png">
+    <h3>Cabelo</h3>
+    <button onclick="agendar('Cabelo')">Agendar</button>
+  </div>
+
+  <div class="card">
+    <img src="img/unha.png">
+    <h3>Manicure</h3>
+    <button onclick="agendar('Manicure')">Agendar</button>
+  </div>
+
+  <div class="card">
+    <img src="img/maquiagem.png">
+    <h3>Maquiagem</h3>
+    <button onclick="agendar('Maquiagem')">Agendar</button>
+  </div>
+
+</div>
+
+</section>
+
+<!-- AGENDAMENTOS -->
+<section id="agendamento" class="agendamento">
+
+<h2>📅 Agendamentos</h2>
+
+<ul id="listaAgendamentos"></ul>
+
+</section>
+
+<!-- AVALIAÇÕES -->
+<section id="avaliacoes" class="avaliacoes">
+
+<h2 class="titulo">⭐ Avaliações</h2>
+
+<input id="nomeAvaliacao" placeholder="Seu nome">
+
+<select id="notaAvaliacao">
+  <option value="5">⭐⭐⭐⭐⭐</option>
+  <option value="4">⭐⭐⭐⭐</option>
+  <option value="3">⭐⭐⭐</option>
+  <option value="2">⭐⭐</option>
+  <option value="1">⭐</option>
+</select>
+
+<br>
+
+<textarea id="comentarioAvaliacao" placeholder="Comentário"></textarea>
+
+<br>
+
+<button onclick="enviarAvaliacao()">Enviar Avaliação</button>
+
+<ul id="listaAvaliacoes"></ul>
+
+</section>
+
+<!-- CONTATO -->
+<section id="contato" class="contato">
+
+<h2>📞 Contato</h2>
+
+<a class="btn" href="https://wa.me/11953114832">💬 WhatsApp</a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Bella Beauty
+</footer>
+
+<script>
+
+/* =========================
+   DADOS (SALVOS NO NAVEGADOR)
+========================= */
+
+let agendamentos = JSON.parse(localStorage.getItem("agendamentos")) || [];
+let avaliacoes = JSON.parse(localStorage.getItem("avaliacoes")) || [];
+
+/* =========================
+   AGENDAMENTO
+========================= */
+
+function agendar(servico){
+
+  let nome = prompt("Seu nome:");
+  let data = prompt("Data do agendamento:");
+
+  if(!nome || !data){
+    alert("Preencha tudo!");
+    return;
+  }
+
+  agendamentos.push({ nome, servico, data });
+
+  salvar();
+  atualizarAgendamentos();
+}
+
+function atualizarAgendamentos(){
+
+  let lista = document.getElementById("listaAgendamentos");
+  lista.innerHTML = "";
+
+  agendamentos.forEach((a,i)=>{
+
+    lista.innerHTML += `
+      <li>
+        💖 ${a.nome} - ${a.servico} - 📅 ${a.data}
+        <button onclick="removerAgendamento(${i})">❌</button>
+      </li>
+    `;
+  });
+}
+
+function removerAgendamento(i){
+  agendamentos.splice(i,1);
+  salvar();
+  atualizarAgendamentos();
+}
+
+/* =========================
+   AVALIAÇÕES
+========================= */
+
+function enviarAvaliacao(){
+
+  let nome = document.getElementById("nomeAvaliacao").value;
+  let nota = document.getElementById("notaAvaliacao").value;
+  let comentario = document.getElementById("comentarioAvaliacao").value;
+
+  if(!nome || !comentario){
+    alert("Preencha tudo!");
+    return;
+  }
+
+  avaliacoes.push({
+    nome,
+    nota: Number(nota),
+    comentario
+  });
+
+  document.getElementById("nomeAvaliacao").value = "";
+  document.getElementById("comentarioAvaliacao").value = "";
+
+  salvar();
+  atualizarAvaliacoes();
+}
+
+function atualizarAvaliacoes(){
+
+  let lista = document.getElementById("listaAvaliacoes");
+  lista.innerHTML = "";
+
+  avaliacoes.forEach(a=>{
+
+    lista.innerHTML += `
+      <li>
+        <b>${a.nome}</b><br>
+        ${"⭐".repeat(a.nota)}<br>
+        ${a.comentario}
+      </li>
+    `;
+  });
+}
+
+/* =========================
+   SALVAR DADOS
+========================= */
+
+function salvar(){
+  localStorage.setItem("agendamentos", JSON.stringify(agendamentos));
+  localStorage.setItem("avaliacoes", JSON.stringify(avaliacoes));
+}
+
+/* INICIALIZA */
+atualizarAgendamentos();
+atualizarAvaliacoes();
+
+</script>
+
+</body>
+</html>
